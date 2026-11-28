@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yusi Snow Globe</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <h1>Yusi&rsquo;s Snow Globe</h1>
+      <p class="hint" id="hint">Drag the globe to shake it</p>
+    </header>
+
+    <div class="stage" id="stage">
+      <div class="globe" id="globe">
+        <canvas id="scene"></canvas>
+        <div class="glass" aria-hidden="true"></div>
+        <div class="refraction" aria-hidden="true"></div>
+        <div class="reflection" aria-hidden="true"></div>
+        <div class="rim" aria-hidden="true"></div>
+        <div class="specular" aria-hidden="true"></div>
+      </div>
+      <div class="base" aria-hidden="true">
+        <div class="caustic"></div>
+        <div class="base-top"></div>
+        <div class="base-body"><span class="plaque">YUSI</span></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="pill" id="btn-shake" type="button">Shake</button>
+      <button class="pill" id="btn-reset" type="button">Reset snow</button>
+      <label class="pill pill-slider">
+        <span class="pill-label">Snowfall</span>
+        <input id="intensity" type="range" min="40" max="420" step="10" value="250" aria-label="Snowfall intensity">
+        <span class="pill-value" id="intensity-value">250</span>
+      </label>
+      <button class="pill pill-toggle" id="btn-set" type="button" aria-pressed="true">
+        <span class="dot"></span><span id="set-label">Christmas</span>
+      </button>
+    </div>
+
+    <p class="motion-note" id="motion-note" hidden>
+      <button class="linkish" id="btn-motion" type="button">Enable shake-to-shake</button>
+    </p>
+  </main>
+
+  <script src="js/camera.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/yusi.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
